@@ -77,10 +77,6 @@
     ],
     "performanceData": [
       {
-        "month": "06/08",
-        "return": 29.33
-      },
-      {
         "month": "06/15",
         "return": 30.81
       },
@@ -183,6 +179,10 @@
       {
         "month": "12/07",
         "return": 19.65
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -266,10 +266,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 22.47
-      },
       {
         "month": "06/15",
         "return": 23.56
@@ -373,6 +369,10 @@
       {
         "month": "12/07",
         "return": 16.44
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -456,10 +456,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 19.46
-      },
       {
         "month": "06/15",
         "return": 20.38
@@ -563,6 +559,10 @@
       {
         "month": "12/07",
         "return": 15.89
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -616,10 +616,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 15.04
-      },
       {
         "month": "06/15",
         "return": 16.01
@@ -723,6 +719,10 @@
       {
         "month": "12/07",
         "return": 11.46
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -806,10 +806,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 16.52
-      },
       {
         "month": "06/15",
         "return": 17.62
@@ -913,6 +909,10 @@
       {
         "month": "12/07",
         "return": 11.44
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -996,10 +996,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 16.78
-      },
       {
         "month": "06/15",
         "return": 17.79
@@ -1103,6 +1099,10 @@
       {
         "month": "12/07",
         "return": 11.07
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -1186,10 +1186,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 16.85
-      },
       {
         "month": "06/15",
         "return": 17.87
@@ -1293,6 +1289,10 @@
       {
         "month": "12/07",
         "return": 11.25
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -1376,10 +1376,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 13.32
-      },
       {
         "month": "06/15",
         "return": 14.29
@@ -1483,6 +1479,10 @@
       {
         "month": "12/07",
         "return": 8.73
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -1566,10 +1566,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 21.72
-      },
       {
         "month": "06/15",
         "return": 23.1
@@ -1673,6 +1669,10 @@
       {
         "month": "12/07",
         "return": 14.93
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -1756,10 +1756,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 14.81
-      },
       {
         "month": "06/15",
         "return": 15.35
@@ -1863,6 +1859,10 @@
       {
         "month": "12/07",
         "return": 12.09
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -1946,10 +1946,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 16.6
-      },
       {
         "month": "06/15",
         "return": 17.83
@@ -2053,6 +2049,10 @@
       {
         "month": "12/07",
         "return": 11.0
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -2076,70 +2076,66 @@
     "控股": [
       {
         "庫存": "SpaceX(SPCX.US)",
-        "百分比": 9.28,
-        "改變": "-",
-        "changeVal": 0.0
+        "百分比": 9.5,
+        "改變": "🔺0.22%",
+        "changeVal": 0.22000000000000064
       },
       {
         "庫存": "Tesla(TSLA.US)",
-        "百分比": 8.42,
-        "改變": "-",
-        "changeVal": 0.0
+        "百分比": 8.36,
+        "改變": "🔻0.06%",
+        "changeVal": -0.0600000000000005
       },
       {
         "庫存": "Shopify(SHOP.US)",
-        "百分比": 5.24,
-        "改變": "-",
-        "changeVal": 0.0
+        "百分比": 5.71,
+        "改變": "🔺0.47%",
+        "changeVal": 0.46999999999999975
       },
       {
         "庫存": "Amazon(AMZN.US)",
-        "百分比": 5.23,
-        "改變": "-",
-        "changeVal": 0.0
+        "百分比": 5.22,
+        "改變": "🔻0.01%",
+        "changeVal": -0.010000000000000675
       },
       {
         "庫存": "Meta(META.US)",
-        "百分比": 4.84,
-        "改變": "-",
-        "changeVal": 0.0
+        "百分比": 5.06,
+        "改變": "🔺0.22%",
+        "changeVal": 0.21999999999999975
       },
       {
         "庫存": "Palantir Technologies(PLTR.US)",
-        "百分比": 4.43,
-        "改變": "-",
-        "changeVal": 0.0
-      },
-      {
-        "庫存": "Tempus(TEM.US)",
-        "百分比": 4.29,
-        "改變": "-",
-        "changeVal": 0.0
-      },
-      {
-        "庫存": "Microsoft(MSFT.US)",
-        "百分比": 4.27,
-        "改變": "-",
-        "changeVal": 0.0
+        "百分比": 4.36,
+        "改變": "🔻0.07%",
+        "changeVal": -0.0699999999999994
       },
       {
         "庫存": "AMD(AMD.US)",
-        "百分比": 4.17,
-        "改變": "-",
-        "changeVal": 0.0
+        "百分比": 4.26,
+        "改變": "🔺0.09%",
+        "changeVal": 0.08999999999999986
+      },
+      {
+        "庫存": "Microsoft(MSFT.US)",
+        "百分比": 4.21,
+        "改變": "🔻0.06%",
+        "changeVal": -0.05999999999999961
+      },
+      {
+        "庫存": "Tempus(TEM.US)",
+        "百分比": 3.98,
+        "改變": "🔻0.31%",
+        "changeVal": -0.31000000000000005
       },
       {
         "庫存": "Alphabet - Class C Capital Stock(GOOG.US)",
-        "百分比": 3.58,
-        "改變": "-",
-        "changeVal": 0.0
+        "百分比": 3.49,
+        "改變": "🔻0.09%",
+        "changeVal": -0.08999999999999986
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 11.35
-      },
       {
         "month": "06/15",
         "return": 11.92
@@ -2243,6 +2239,10 @@
       {
         "month": "12/07",
         "return": 10.51
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -2326,10 +2326,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 20.88
-      },
       {
         "month": "06/15",
         "return": 22.96
@@ -2433,6 +2429,10 @@
       {
         "month": "12/07",
         "return": 12.02
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -2516,10 +2516,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 17.63
-      },
       {
         "month": "06/15",
         "return": 18.01
@@ -2623,6 +2619,10 @@
       {
         "month": "12/07",
         "return": 14.74
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -2706,10 +2706,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 19.25
-      },
       {
         "month": "06/15",
         "return": 20.97
@@ -2813,6 +2809,10 @@
       {
         "month": "12/07",
         "return": 11.97
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -2896,10 +2896,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 18.16
-      },
       {
         "month": "06/15",
         "return": 19.71
@@ -3003,6 +2999,10 @@
       {
         "month": "12/07",
         "return": 11.09
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -3086,10 +3086,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 101.33
-      },
       {
         "month": "06/15",
         "return": 106.65
@@ -3193,6 +3189,10 @@
       {
         "month": "12/07",
         "return": 86.15
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -3276,10 +3276,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 29.89
-      },
       {
         "month": "06/15",
         "return": 31.4
@@ -3383,6 +3379,10 @@
       {
         "month": "12/07",
         "return": 27.5
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -3466,10 +3466,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 47.79
-      },
       {
         "month": "06/15",
         "return": 49.87
@@ -3573,6 +3569,10 @@
       {
         "month": "12/07",
         "return": 45.0
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -3656,10 +3656,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 27.3
-      },
       {
         "month": "06/15",
         "return": 29.02
@@ -3763,6 +3759,10 @@
       {
         "month": "12/07",
         "return": 22.13
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -3846,10 +3846,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 31.72
-      },
       {
         "month": "06/15",
         "return": 33.92
@@ -3953,6 +3949,10 @@
       {
         "month": "12/07",
         "return": 25.95
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -4036,10 +4036,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 59.6
-      },
       {
         "month": "06/15",
         "return": 62.8
@@ -4143,6 +4139,10 @@
       {
         "month": "12/07",
         "return": 49.72
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -4226,10 +4226,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 227.48
-      },
       {
         "month": "06/15",
         "return": 240.01
@@ -4333,6 +4329,10 @@
       {
         "month": "12/07",
         "return": 193.7
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -4416,10 +4416,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 28.94
-      },
       {
         "month": "06/15",
         "return": 29.05
@@ -4523,6 +4519,10 @@
       {
         "month": "12/07",
         "return": 25.03
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -4606,10 +4606,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 73.55
-      },
       {
         "month": "06/15",
         "return": 74.25
@@ -4713,6 +4709,10 @@
       {
         "month": "12/07",
         "return": 73.25
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -4742,10 +4742,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 53.85
-      },
       {
         "month": "06/15",
         "return": 55.6
@@ -4849,6 +4845,10 @@
       {
         "month": "12/07",
         "return": 33.42
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -4932,10 +4932,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 28.23
-      },
       {
         "month": "06/15",
         "return": 29.77
@@ -5039,6 +5035,10 @@
       {
         "month": "12/07",
         "return": 26.49
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
@@ -5122,10 +5122,6 @@
       }
     ],
     "performanceData": [
-      {
-        "month": "06/08",
-        "return": 28.23
-      },
       {
         "month": "06/15",
         "return": 30.46
@@ -5229,6 +5225,10 @@
       {
         "month": "12/07",
         "return": 28.6
+      },
+      {
+        "month": "12/14",
+        "return": 0.0
       }
     ],
     "foundedDate": "N/A",
